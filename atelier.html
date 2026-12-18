@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Atelier</title>
+<meta name="claude:search" content="Site vitrine à plusieurs pages d'une marque de soins capillaires naturels à Koumassi, Abidjan : accueil, produits par gamme, atelier avec vidéo, contact avec WhatsApp et carte Google Maps. Thème violet, noir et or.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* Plan : noir violacé, violet électrique, or. Pages séparées : accueil, produits, atelier, contact. */
+:root{--bg:#0c0714;--card:#170d26;--text:#f4ecfb;--muted:#b3a3c7;--gold:#f2b84b;--rose:#8a3ffc;--line:rgba(244,236,251,.15);--display:"Fraunces",Georgia,serif;--body:"Manrope",system-ui,sans-serif;color-scheme:dark}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="atelier">
+<div id="site-nav"></div>
+<main>
+
+<div class="wrap pagehead"><span class="eyebrow">L'atelier</span><h1>Des plantes, de l'huile, du temps</h1><p>Nos préparations sont infusées et mises en flacon à la main.</p></div>
+<section style="padding-bottom:0"><div class="wrap"><div class="vids" id="vids"></div></div></section>
+<section><div class="wrap"><div class="gal" id="atelier"></div></div></section>
+<section style="padding-top:0"><div class="wrap"><div class="cta-band"><h2>Envie d'essayer nos soins ?</h2><a class="btn btn-violet" href="produits.html">Voir les produits</a></div></div></section>
+</main>
+<div id="site-foot"></div>
+<script src="products.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

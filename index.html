@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lumi Hair</title>
+<meta name="claude:search" content="Site vitrine à plusieurs pages d'une marque de soins capillaires naturels à Koumassi, Abidjan : accueil, produits par gamme, atelier avec vidéo, contact avec WhatsApp et carte Google Maps. Thème violet, noir et or.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* Plan : noir violacé, violet électrique, or. Pages séparées : accueil, produits, atelier, contact. */
+:root{--bg:#0c0714;--card:#170d26;--text:#f4ecfb;--muted:#b3a3c7;--gold:#f2b84b;--rose:#8a3ffc;--line:rgba(244,236,251,.15);--display:"Fraunces",Georgia,serif;--body:"Manrope",system-ui,sans-serif;color-scheme:dark}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="home">
+<div id="site-nav"></div>
+<main>
+
+<section class="hero">
+  <i class="blob b1"></i><i class="blob b2"></i>
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Soins capillaires naturels · Koumassi</span>
+      <h1>Des soins qui <em>font briller</em> vos cheveux naturels.</h1>
+      <p class="lead" id="tagline"></p>
+      <div class="hero-cta">
+        <a class="btn btn-violet" href="produits.html">Voir les produits</a>
+        <a class="btn btn-wa" data-wa target="_blank" rel="noopener">Commander sur WhatsApp</a>
+      </div>
+      <div class="stats">
+        <div><strong id="count-ranges">4</strong><span>gammes</span></div>
+        <div><strong id="count-products">6</strong><span>produits</span></div>
+        <div><strong>100 %</strong><span>fait main</span></div>
+      </div>
+    </div>
+    <div style="position:relative"><div class="hero-art" id="hero-art"></div><div class="badge">Réponse rapide sur <b>WhatsApp</b></div></div>
+  </div>
+</section>
+<div class="marquee" aria-hidden="true"><div class="track" id="track"></div></div>
+<section><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">Nos gammes</span><h2>Choisissez votre soin</h2><p>Touchez une gamme pour voir tous ses produits.</p></div>
+  <div class="teasers" id="teasers"></div>
+</div></section>
+<section id="pourquoi" style="background:var(--card)"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">Pourquoi nous</span><h2>La qualité qu'on voit et qu'on sent</h2></div>
+  <div class="why">
+    <div><span class="ico">✦</span><h3>À base de plantes</h3><p>Romarin, fenugrec, hibiscus et huiles choisies pour leur douceur.</p></div>
+    <div><span class="ico">✦</span><h3>Fait à la main</h3><p>Chaque préparation est infusée et mise en flacon dans notre atelier.</p></div>
+    <div><span class="ico">✦</span><h3>Conseil personnalisé</h3><p>Écrivez-nous sur WhatsApp, on vous aide à choisir le bon soin.</p></div>
+    <div><span class="ico">✦</span><h3>Au cœur de Koumassi</h3><p>Passez voir les produits, ou commandez à distance.</p></div>
+  </div>
+</div></section>
+<section><div class="wrap"><div class="cta-band"><h2>Une question ? Écrivez-nous maintenant.</h2><a class="btn btn-wa" data-wa target="_blank" rel="noopener">Ouvrir WhatsApp</a></div></div></section>
+</main>
+<div id="site-foot"></div>
+<script src="products.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
